@@ -1,0 +1,5 @@
+{
+    "rewrites": [
+          { "source": "/(.*)", "destination": "/saraswat-legal-website_3.html" }
+    ]
+}
